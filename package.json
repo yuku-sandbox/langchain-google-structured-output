@@ -8,5 +8,12 @@
   },
   "peerDependencies": {
     "typescript": "^5"
+  },
+  "dependencies": {
+    "@langchain/core": "link:@langchain/core",
+    "@langchain/google-genai": "link:@langchain/google-genai",
+    "@langchain/google-vertexai": "link:@langchain/google-vertexai",
+    "langchain": "link:langchain",
+    "zod": "^4.1.13"
   }
 }
